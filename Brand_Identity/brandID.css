@@ -1,0 +1,24 @@
+@import url("https://use.typekit.net/ywh6kby.css");
+
+@font-face {
+  font-family: "Poppins";
+  src: url("https://assets.codepen.io/16383312/Poppins-Regular.ttf");
+}
+
+:root {
+  --cream: #f5f1eb;
+  --warm-beige: #e8dfd5;
+  --taupe: #cbbfb3;
+  --soft-brown: #8a7f73;
+  --deep-brown: #3f3a36;
+  --charcoal: #2b2b2b;
+  --white: #ffffff;
+  --line: #ddd2c6;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
